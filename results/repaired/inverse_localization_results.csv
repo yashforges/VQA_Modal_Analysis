@@ -1,0 +1,11 @@
+scenario,true_damage_vector,baseline_alarm_rate_pct,baseline_loc_accuracy_pct,cyber_physical_alarm_rate_pct,cyber_physical_loc_accuracy_pct,rank_condition,status
+Healthy_Control,"[0.0, 0.0, 0.0, 0.0]",0.8,100.0,1.2,100.0,Rank-Deficient (2 modes),Healthy Control
+Near_Support_10%,"[0.1, 0.0, 0.0, 0.0]",100.0,93.60000000000001,100.0,96.39999999999999,Rank-Deficient (2 modes),Damaged
+Near_Support_20%,"[0.2, 0.0, 0.0, 0.0]",100.0,100.0,100.0,100.0,Rank-Deficient (2 modes),Damaged
+Near_Support_30%,"[0.3, 0.0, 0.0, 0.0]",100.0,100.0,100.0,100.0,Rank-Deficient (2 modes),Damaged
+Mid_Span_10%,"[0.0, 0.1, 0.0, 0.0]",100.0,98.2,100.0,99.4,Rank-Deficient (2 modes),Damaged
+Mid_Span_20%,"[0.0, 0.2, 0.0, 0.0]",100.0,100.0,100.0,100.0,Rank-Deficient (2 modes),Damaged
+Mid_Span_30%,"[0.0, 0.3, 0.0, 0.0]",100.0,100.0,100.0,100.0,Rank-Deficient (2 modes),Damaged
+Dual_Crack_0_1,"[0.15, 0.15, 0.0, 0.0]",100.0,0.0,100.0,100.0,Rank-Deficient (2 modes),Damaged
+Dual_Crack_1_2,"[0.0, 0.15, 0.15, 0.0]",100.0,100.0,100.0,100.0,Rank-Deficient (2 modes),Damaged
+Dual_Crack_0_3,"[0.15, 0.0, 0.0, 0.15]",100.0,100.0,100.0,100.0,Rank-Deficient (2 modes),Damaged

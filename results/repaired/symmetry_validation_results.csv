@@ -1,0 +1,4 @@
+n_qubits,dofs,involution_error,comm_K_error,comm_M_error,v_diag_error,n_params_subspace,even_circuit_mean_T,even_circuit_max_dev,even_subspace_leakage_pct,odd_circuit_mean_T,odd_circuit_max_dev,odd_subspace_leakage_pct
+2,4,0.0,0.0,0.0,3.1560822113208575e-16,3,1.0,5.551115123125783e-16,0.0,-1.0,5.551115123125783e-16,0.0
+3,8,0.0,0.0,0.0,5.466494742872059e-16,6,1.0,6.661338147750939e-16,0.0,-0.9999999999999999,6.661338147750939e-16,0.0
+4,16,0.0,0.0,0.0,8.35020864842979e-16,9,1.0,8.881784197001252e-16,0.0,-1.0,7.771561172376096e-16,0.0

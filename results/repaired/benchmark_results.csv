@@ -1,0 +1,7 @@
+n_qubits,dofs,method,optimizer,success_rate_pct,mean_error_pct,mean_iterations,leakage_status
+2,4,Baseline_A4_Heuristic,COBYLA,0.0,40.82796674488219,70.6,Violated (~99.8%)
+2,4,Repaired_Subspace_VQGE,L-BFGS-B,100.0,1.3269062128725837e-10,6.9,Strict 0.0% Analytical
+3,8,Baseline_A4_Heuristic,COBYLA,0.0,202.7180959036362,250.0,Violated (~99.8%)
+3,8,Repaired_Subspace_VQGE,L-BFGS-B,100.0,1.75936751189671e-08,19.9,Strict 0.0% Analytical
+4,16,Baseline_A4_Heuristic,COBYLA,0.0,914.4975077163708,250.0,Violated (~99.8%)
+4,16,Repaired_Subspace_VQGE,L-BFGS-B,100.0,1.8645075276164783e-05,74.9,Strict 0.0% Analytical

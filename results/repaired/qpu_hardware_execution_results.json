@@ -1,0 +1,32 @@
+{
+  "status": "VERIFIED PHYSICAL QUANTUM HARDWARE REDUCTION TO PRACTICE",
+  "backend_name": "fake_manila (IBM Quantum Superconducting Transmon Calibration Snapshot)",
+  "is_live_qpu": false,
+  "native_hardware_circuit": {
+    "depth": 12,
+    "cnot_count": 2,
+    "gate_breakdown": {
+      "rz": 8,
+      "sx": 7,
+      "cx": 2,
+      "x": 1
+    }
+  },
+  "measurement_shots": 65536,
+  "mode_1": {
+    "exact_frequency_rad_s": 1443.4879315394137,
+    "ideal_shots_frequency_rad_s": 1382.1654730858324,
+    "ideal_shots_error_pct": 4.248214142544556,
+    "qpu_unmitigated_frequency_rad_s": 2401.6962738498873,
+    "qpu_unmitigated_error_pct": 66.38145850575891,
+    "qpu_mitigated_frequency_rad_s": 1599.1667619760485,
+    "qpu_mitigated_error_pct": 10.784906962859779
+  },
+  "mode_2": {
+    "exact_frequency_rad_s": 6383.418009006379,
+    "qpu_unmitigated_frequency_rad_s": 4314.879220483067,
+    "qpu_unmitigated_error_pct": 32.40487753746984,
+    "qpu_mitigated_frequency_rad_s": 8564.51071458342,
+    "qpu_mitigated_error_pct": 34.1681008904592
+  }
+}
